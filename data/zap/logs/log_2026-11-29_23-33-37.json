@@ -1,0 +1,13 @@
+{
+  "timestamp": "2026-11-29T23:33:33.910303",
+  "source": "zap",
+  "status": "sucesso",
+  "total_encontrados": 72,
+  "top_filtrados": 10,
+  "alertas": 0,
+  "tempo_execucao_seg": 3.91,
+  "mensagens": [
+    "Estado carregado com sucesso",
+    "72 imóveis coletados"
+  ]
+}

@@ -7684,6 +7684,34 @@
     "https://www.zapimoveis.com.br/imovel/aluguel-apartamento-1-quarto-urca-zona-sul-rio-de-janeiro-rj-50m2-id-2924705477/": {
       "first_seen": "2026-11-29T16:59:01.264270",
       "last_score": 40.0
+    },
+    "https://www.zapimoveis.com.br/imovel/aluguel-apartamento-2-quartos-mobiliado-leblon-zona-sul-rio-de-janeiro-rj-62m2-id-2924969094/": {
+      "first_seen": "2026-11-30T22:11:53.031278",
+      "last_score": 80.0
+    },
+    "https://www.zapimoveis.com.br/imovel/aluguel-apartamento-2-quartos-mobiliado-copacabana-zona-sul-rio-de-janeiro-rj-83m2-id-2924967214/": {
+      "first_seen": "2026-11-30T22:11:53.031278",
+      "last_score": 65.0
+    },
+    "https://www.zapimoveis.com.br/imovel/aluguel-apartamento-2-quartos-mobiliado-laranjeiras-zona-sul-rio-de-janeiro-rj-74m2-id-2924968799/": {
+      "first_seen": "2026-11-30T22:11:53.031278",
+      "last_score": 65.0
+    },
+    "https://www.zapimoveis.com.br/imovel/aluguel-apartamento-3-quartos-mobiliado-botafogo-zona-sul-rio-de-janeiro-rj-78m2-id-2924967817/": {
+      "first_seen": "2026-11-30T22:11:53.031278",
+      "last_score": 65.0
+    },
+    "https://www.zapimoveis.com.br/imovel/aluguel-apartamento-1-quarto-mobiliado-flamengo-zona-sul-rio-de-janeiro-rj-50m2-id-2924968201/": {
+      "first_seen": "2026-11-30T22:11:53.031278",
+      "last_score": 50.0
+    },
+    "https://www.zapimoveis.com.br/imovel/aluguel-apartamento-2-quartos-com-administracao-flamengo-zona-sul-rio-de-janeiro-rj-67m2-id-2924970411/": {
+      "first_seen": "2026-11-30T22:11:53.031278",
+      "last_score": 50.0
+    },
+    "https://www.zapimoveis.com.br/imovel/aluguel-quitinete-1-quarto-com-blindex-copacabana-zona-sul-rio-de-janeiro-rj-40m2-id-2924651100/": {
+      "first_seen": "2026-11-30T22:11:53.031278",
+      "last_score": 45.0
     }
   }
 }

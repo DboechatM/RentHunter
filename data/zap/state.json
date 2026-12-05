@@ -7163,7 +7163,7 @@
     },
     "https://www.zapimoveis.com.br/imovel/aluguel-apartamento-1-quarto-mobiliado-botafogo-zona-sul-rio-de-janeiro-rj-58m2-id-2904095197/": {
       "first_seen": "2026-11-11T16:17:18.551432",
-      "last_score": 40.0
+      "last_score": 50.0
     },
     "https://www.zapimoveis.com.br/imovel/aluguel-apartamento-1-quarto-copacabana-zona-sul-rio-de-janeiro-rj-50m2-id-2920762722/": {
       "first_seen": "2026-11-11T16:17:18.551432",
@@ -7844,6 +7844,14 @@
     "https://www.zapimoveis.com.br/imovel/aluguel-apartamento-1-quarto-com-salao-de-video-cinema-gloria-zona-sul-rio-de-janeiro-rj-45m2-id-2925695805/": {
       "first_seen": "2026-12-04T17:22:50.675800",
       "last_score": 35.0
+    },
+    "https://www.zapimoveis.com.br/imovel/aluguel-apartamento-2-quartos-com-ar-condicionado-botafogo-zona-sul-rio-de-janeiro-rj-74m2-id-2925707794/": {
+      "first_seen": "2026-12-04T23:49:42.513328",
+      "last_score": 65.0
+    },
+    "https://www.zapimoveis.com.br/imovel/aluguel-apartamento-1-quarto-com-cozinha-gloria-zona-sul-rio-de-janeiro-rj-45m2-id-2925695805/": {
+      "first_seen": "2026-12-04T23:49:42.513328",
+      "last_score": 45.0
     }
   }
 }

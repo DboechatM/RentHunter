@@ -6519,7 +6519,7 @@
     },
     "https://www.zapimoveis.com.br/imovel/aluguel-apartamento-1-quarto-com-hall-de-entrada-copacabana-zona-sul-rio-de-janeiro-rj-60m2-id-2913671242/": {
       "first_seen": "2026-10-22T13:42:48.337322",
-      "last_score": 40.0
+      "last_score": 50.0
     },
     "https://www.zapimoveis.com.br/imovel/aluguel-apartamento-1-quarto-com-blindex-copacabana-zona-sul-rio-de-janeiro-rj-50m2-id-2909715517/": {
       "first_seen": "2026-10-22T13:42:48.337322",
@@ -7928,6 +7928,30 @@
     "https://www.zapimoveis.com.br/imovel/aluguel-apartamento-3-quartos-mobiliado-botafogo-zona-sul-rio-de-janeiro-rj-78m2-id-2926090317/": {
       "first_seen": "2026-12-06T23:22:36.567013",
       "last_score": 65.0
+    },
+    "https://www.zapimoveis.com.br/imovel/aluguel-apartamento-2-quartos-com-cozinha-botafogo-zona-sul-rio-de-janeiro-rj-75m2-id-2925707794/": {
+      "first_seen": "2026-12-07T22:22:47.979514",
+      "last_score": 65.0
+    },
+    "https://www.zapimoveis.com.br/imovel/aluguel-cobertura-2-quartos-com-armario-de-cozinha-jardim-botanico-zona-sul-rio-de-janeiro-rj-55m2-id-2926172125/": {
+      "first_seen": "2026-12-07T22:22:47.979514",
+      "last_score": 60.0
+    },
+    "https://www.zapimoveis.com.br/imovel/aluguel-apartamento-1-quarto-com-acesso-24-horas-copacabana-zona-sul-rio-de-janeiro-rj-50m2-id-2926198489/": {
+      "first_seen": "2026-12-07T22:22:47.979514",
+      "last_score": 50.0
+    },
+    "https://www.zapimoveis.com.br/imovel/aluguel-apartamento-2-quartos-com-elevador-leme-zona-sul-rio-de-janeiro-rj-45m2-id-2918518278/": {
+      "first_seen": "2026-12-07T22:22:47.979514",
+      "last_score": 45.0
+    },
+    "https://www.zapimoveis.com.br/imovel/aluguel-apartamento-1-quarto-com-cozinha-copacabana-zona-sul-rio-de-janeiro-rj-44m2-id-2925727302/": {
+      "first_seen": "2026-12-07T22:22:47.979514",
+      "last_score": 35.0
+    },
+    "https://www.zapimoveis.com.br/imovel/aluguel-apartamento-1-quarto-com-armario-embutido-flamengo-zona-sul-rio-de-janeiro-rj-49m2-id-2926002010/": {
+      "first_seen": "2026-12-07T22:22:47.979514",
+      "last_score": 35.0
     }
   }
 }

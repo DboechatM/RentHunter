@@ -8212,6 +8212,26 @@
     "https://www.zapimoveis.com.br/imovel/aluguel-apartamento-1-quarto-com-armario-embutido-flamengo-zona-sul-rio-de-janeiro-rj-48m2-id-2926002010/": {
       "first_seen": "2026-12-16T17:49:15.548070",
       "last_score": 35.0
+    },
+    "https://www.zapimoveis.com.br/imovel/aluguel-apartamento-1-quarto-sao-conrado-zona-sul-rio-de-janeiro-rj-50m2-id-2927739290/": {
+      "first_seen": "2026-12-16T22:44:26.261568",
+      "last_score": 70.0
+    },
+    "https://www.zapimoveis.com.br/imovel/aluguel-apartamento-2-quartos-botafogo-zona-sul-rio-de-janeiro-rj-60m2-id-2927747518/": {
+      "first_seen": "2026-12-16T22:44:26.261568",
+      "last_score": 50.0
+    },
+    "https://www.zapimoveis.com.br/imovel/aluguel-apartamento-1-quarto-com-acesso-24-horas-copacabana-zona-sul-rio-de-janeiro-rj-40m2-id-2927731900/": {
+      "first_seen": "2026-12-16T22:44:26.261568",
+      "last_score": 45.0
+    },
+    "https://www.zapimoveis.com.br/imovel/aluguel-apartamento-1-quarto-copacabana-zona-sul-rio-de-janeiro-rj-45m2-id-2927733218/": {
+      "first_seen": "2026-12-16T22:44:26.261568",
+      "last_score": 45.0
+    },
+    "https://www.zapimoveis.com.br/imovel/aluguel-loft-1-quarto-com-piscina-sao-conrado-zona-sul-rio-de-janeiro-rj-40m2-id-2927748420/": {
+      "first_seen": "2026-12-16T22:44:26.261568",
+      "last_score": 35.0
     }
   }
 }

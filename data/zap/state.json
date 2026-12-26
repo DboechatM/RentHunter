@@ -8448,6 +8448,22 @@
     "https://www.zapimoveis.com.br/imovel/aluguel-apartamento-1-quarto-com-tv-a-cabo-copacabana-zona-sul-rio-de-janeiro-rj-55m2-id-2927769032/": {
       "first_seen": "2026-12-25T15:22:49.613207",
       "last_score": 40.0
+    },
+    "https://www.zapimoveis.com.br/imovel/aluguel-apartamento-3-quartos-mobiliado-botafogo-zona-sul-rio-de-janeiro-rj-78m2-id-2928955521/": {
+      "first_seen": "2026-12-25T22:00:00.367697",
+      "last_score": 65.0
+    },
+    "https://www.zapimoveis.com.br/imovel/aluguel-apartamento-2-quartos-mobiliado-laranjeiras-zona-sul-rio-de-janeiro-rj-74m2-id-2928955717/": {
+      "first_seen": "2026-12-25T22:00:00.367697",
+      "last_score": 65.0
+    },
+    "https://www.zapimoveis.com.br/imovel/aluguel-apartamento-2-quartos-mobiliado-copacabana-zona-sul-rio-de-janeiro-rj-83m2-id-2928954725/": {
+      "first_seen": "2026-12-25T22:00:00.367697",
+      "last_score": 65.0
+    },
+    "https://www.zapimoveis.com.br/imovel/aluguel-apartamento-1-quarto-mobiliado-flamengo-zona-sul-rio-de-janeiro-rj-50m2-id-2928955620/": {
+      "first_seen": "2026-12-25T22:00:00.367697",
+      "last_score": 50.0
     }
   }
 }
